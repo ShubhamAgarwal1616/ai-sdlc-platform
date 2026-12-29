@@ -1,0 +1,19 @@
+# Gradle
+/.gradle/
+/build/
+**/build/
+
+# Kotlin / IntelliJ output
+*.class
+/out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Local config
+local.properties
+
+# macOS
+.DS_Store
